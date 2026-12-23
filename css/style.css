@@ -1,0 +1,120 @@
+body{
+    background-color: #D2621E;
+}
+main{
+    background-color: antiquewhite;
+}
+.logo{
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+    float: left;
+}
+.titulos{
+    float: left;
+    width: 250px;
+    margin-top: 30px;
+    font-family: 'Marck Script', cursive;
+}
+.titulo{
+    font-size: 50px;
+}
+.slogan{
+    font-size: 25px;
+}
+.redes-sociais{
+    position: relative;
+    right: 0;
+    width: 185px;
+    float: right;
+    top: -120px;
+}
+h1{
+    font-size: 30px;
+}
+.myFooter{
+    background-color: #A0522D;
+    margin-top: 20px;
+    padding-top: 30px;
+}
+.myFooter .slogan-rodape{
+    font-size: 14px;
+}
+.myFooter h5{
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 45px;
+    color: #FFF;
+}
+.myFooter a:link,
+.myFooter a:visited{
+    color: #D1D1D1;
+    text-decoration: none;
+}
+.myFooter a:hover,
+.myFooter a:active{
+    color: #FFF;
+}
+.myFooter ul{
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+.myFooter .social-networks{
+    margin-top: 35px;
+}
+.myFooter .social-networks a{
+    font-size: 32px;
+    color: #D1D1D1;
+    padding: 10px;
+    transition: 0.5s ease;
+}
+.myFooter .x:hover{
+    color: #00ACED;
+}
+.myFooter .facebook:hover{
+    color: #0077E2;
+}
+.myFooter .instagram:hover{
+    color: purple;
+}
+.myFooter .btn-contato{
+    color: #FFF;
+    background-color: #2D1410;
+    border-radius: 20px;
+    width: 150px;
+    margin-top: 20px;
+    padding: 10px;
+    margin-left: 25px;
+}
+.myFooter .btn-contato:hover{
+    color: #2D1410;
+    background-color: #D1D1D1;
+}
+.myFooter .assinatura{
+    background-color: #2D1410;
+    padding-top: 15px;
+    color: #FFF;
+    padding-bottom: 3px;
+}
+
+
+/* Parte responsiva */
+@media only screen and (max-width: 768px){
+    .logo, .titulos, .redes-sociais{
+        clear: both;
+        float: none;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .myFooter, .myFooter h5, .myFooter ul{
+        text-align: center;
+    }
+    .myFooter .btn-contato{
+        margin-left: 15px;
+    }
+    .redes-sociais.top{
+        /*display: none;*/
+        margin-top: -20px;
+    }
+}
